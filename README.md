@@ -1,5 +1,9 @@
-## Hi there 👋
+## Hi！ Here is Dinggensj!
 
+### Hi！ Here is Dinggensj!
+Hi！ Here is Dinggensj!
+
+[![Dinggensj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dinggensj)](https://github.com/Dinggensj/github-readme-stats)
 <!--
 **Dinggensj/Dinggensj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
