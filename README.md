@@ -3,10 +3,6 @@
 - You can call me **Dinggensj**, **定格那瞬间**.
 - A student who is learning computer science.
 
-## GitHub Stats
-
-![Dinggensj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dinggensj&theme=tokyonight)
-
 <!--
 **Dinggensj/Dinggensj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
